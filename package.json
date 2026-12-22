@@ -6,7 +6,7 @@
   "engines": {"node": ">=22.13.0"},
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node build-worker.js",
     "preview": "vite preview",
     "test": "vitest run",
     "lint": "eslint . --max-warnings 0"
